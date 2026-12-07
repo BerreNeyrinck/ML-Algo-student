@@ -71,7 +71,7 @@ dbscan.fit(X)
 core_mask = np.zeros_like(dbscan.labels_, dtype=bool)
 core_mask[dbscan.core_sample_indices_] = True
 
-anomalies_mask = dbscan.labels_ == -1   # items zonder label
+anomalies_mask = dbscan.labels_ == -1  # items zonder label
 
 non_core_mask = ~(core_mask | anomalies_mask)
 ```
